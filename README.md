@@ -1,2 +1,1 @@
-# gyo
-This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
+# 2023136073 정준교
